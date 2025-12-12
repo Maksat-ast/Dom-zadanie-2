@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Form Practice</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Форма ввода данных</h2>
+
+    <form id="myForm" class="form">
+        <label>
+            Имя:
+            <input type="text" name="username" placeholder="Введите имя">
+        </label>
+
+        <label>
+            Город:
+            <select name="city">
+                <option value="">Выберите город</option>
+                <option value="Astana">Астана</option>
+                <option value="Almaty">Алматы</option>
+                <option value="PVL">Павлодар</option>
+            </select>
+        </label>
+
+        <label>
+            Сообщение:
+            <textarea name="message" placeholder="Ваше сообщение"></textarea>
+        </label>
+
+        <button type="submit">Отправить</button>
+    </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
